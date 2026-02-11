@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bank Account App</title>
+  <link rel="stylesheet" href="bank.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Bank Account</h1>
+
+    <div class="balance" id="balanceDisplay">
+      Current balance: $0
+    </div>
+
+    <div class="controls">
+      <input type="number" id="amountInput" placeholder="Enter amount">
+
+      <div class="buttons">
+        <button onclick="handleDeposit()">Deposit</button>
+        <button onclick="handleWithdraw()">Withdraw</button>
+        <button onclick="showDeposits()">Show Deposits</button>
+        <button onclick="showWithdrawals()">Show Withdrawals</button>
+      </div>
+    </div>
+
+    <div class="output" id="output"></div>
+  </div>
+
+  <script src="bankAccount.js"></script>
+
+
+</body>
+</html>
